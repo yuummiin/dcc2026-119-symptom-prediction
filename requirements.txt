@@ -1,0 +1,12 @@
+# Python 3.13 (Google Colab, 2026-11) 에서 학습·추론 검증
+# torch는 실행 환경의 CUDA에 맞는 빌드로 설치
+numpy==2.4.6
+scipy==1.16.3
+soundfile==0.14.0
+librosa==0.11.0
+torch==2.14.1
+transformers==4.57.1
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==0.36.2
+tqdm==4.67.3
