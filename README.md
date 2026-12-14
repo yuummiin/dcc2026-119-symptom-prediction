@@ -1,7 +1,7 @@
 # 🚑 119 신고 통화 기반 환자 증상 조기 예측
 
 > **DCC(Data Creator Camp) 2026 대학부 본선 🏆 대상**
-> Team **데이터 파수꾼** (4인) · 2026.11
+> Team **데이터 파수꾼** (4인) · 2026.11 · [예선 레포](https://github.com/yuummiin/dcc2026-preliminary-round)
 
 119 신고 통화가 **발화 단위로 한 조각씩 들어오는 상황**에서
 ① 매 순간 환자 증상 9종을 예측하고 (Mission 4-1)
